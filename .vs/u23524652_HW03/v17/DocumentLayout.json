@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|c:\\users\\chris\\onedrive\\desktop\\university of pretoria\\year 2\\year\\inf 272\\u23524652_hw03\\u23524652_hw03\\views\\home\\durationanalysis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\home\\durationanalysis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\types\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\types\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\types\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\types\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\types\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\types\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\borrows\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\borrows\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\borrows\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\borrows\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\authors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\authors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\authors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\authors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\authors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\authors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\home\\combineddetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\home\\combineddetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\models\\bookborrowdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\models\\bookborrowdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\home\\combinedindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\home\\combinedindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\models\\bookavailabilityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\models\\bookavailabilityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\models\\durationanalysisviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\models\\durationanalysisviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\models\\durationanalysisreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\models\\durationanalysisreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\controllers\\borrowscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\controllers\\borrowscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|u23524652_HW03||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_hw03\\controllers\\typescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{943B3681-F14F-45D6-BA9C-12D2B753AB2B}|u23524652_HW03\\u23524652_HW03.csproj|solutionrelative:u23524652_hw03\\controllers\\typescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\borrows\\Delete.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\borrows\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\borrows\\Delete.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\borrows\\Delete.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAADcAAABsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T19:55:39.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\types\\Create.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\types\\Create.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\types\\Create.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\types\\Create.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAACMAAABjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T19:55:19.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\borrows\\Edit.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\borrows\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\borrows\\Edit.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\borrows\\Edit.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAADUAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T19:55:01.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\authors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\authors\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\authors\\Delete.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\authors\\Delete.cshtml",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAB0AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T19:54:30.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\authors\\Create.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\authors\\Create.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\authors\\Create.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\authors\\Create.cshtml",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAACcAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T19:54:11.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DurationAnalysis.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Home\\DurationAnalysis.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\Home\\DurationAnalysis.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Home\\DurationAnalysis.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\Home\\DurationAnalysis.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T16:46:41.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\authors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\authors\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\authors\\Edit.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\authors\\Edit.cshtml",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAACwAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-20T18:15:13.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CombinedIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Home\\CombinedIndex.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\Home\\CombinedIndex.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Home\\CombinedIndex.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\Home\\CombinedIndex.cshtml",
+              "ViewState": "AQIAAJUAAAAAAAAAAAAAAJUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T19:22:11.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\types\\Edit.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\types\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\types\\Edit.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\types\\Edit.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACQAAABnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T15:37:04.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\types\\Delete.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\types\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\types\\Delete.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\types\\Delete.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABYAAABvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T15:45:21.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookAvailabilityViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\BookAvailabilityViewModel.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Models\\BookAvailabilityViewModel.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\BookAvailabilityViewModel.cs",
+              "RelativeToolTip": "u23524652_HW03\\Models\\BookAvailabilityViewModel.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-20T15:39:58.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "authorsController.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\authorsController.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Controllers\\authorsController.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\authorsController.cs",
+              "RelativeToolTip": "u23524652_HW03\\Controllers\\authorsController.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAowFgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T15:28:48.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookBorrowDetail.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\BookBorrowDetail.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Models\\BookBorrowDetail.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\BookBorrowDetail.cs",
+              "RelativeToolTip": "u23524652_HW03\\Models\\BookBorrowDetail.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T16:45:13.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CombinedDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Home\\CombinedDetails.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\Home\\CombinedDetails.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Home\\CombinedDetails.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\Home\\CombinedDetails.cshtml",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAQwGUAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T19:32:21.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "u23524652_HW03\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAkBAAAAAAAAAAAAADwAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T15:20:29.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DurationAnalysisReport.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\DurationAnalysisReport.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Models\\DurationAnalysisReport.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\DurationAnalysisReport.cs",
+              "RelativeToolTip": "u23524652_HW03\\Models\\DurationAnalysisReport.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T16:44:51.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DurationAnalysisViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\DurationAnalysisViewModel.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Models\\DurationAnalysisViewModel.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Models\\DurationAnalysisViewModel.cs",
+              "RelativeToolTip": "u23524652_HW03\\Models\\DurationAnalysisViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T17:16:42.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAqwBgAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T19:17:23.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\students\\Create.cshtml",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Views\\students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Views\\students\\Create.cshtml",
+              "RelativeToolTip": "u23524652_HW03\\Views\\students\\Create.cshtml",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAEUAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-19T19:20:40.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "studentsController.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\studentsController.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Controllers\\studentsController.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\studentsController.cs",
+              "RelativeToolTip": "u23524652_HW03\\Controllers\\studentsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-20T15:38:55.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "borrowsController.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\borrowsController.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Controllers\\borrowsController.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\borrowsController.cs",
+              "RelativeToolTip": "u23524652_HW03\\Controllers\\borrowsController.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAQwFIAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T15:31:30.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "typesController.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\typesController.cs",
+              "RelativeDocumentMoniker": "u23524652_HW03\\Controllers\\typesController.cs",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\Controllers\\typesController.cs",
+              "RelativeToolTip": "u23524652_HW03\\Controllers\\typesController.cs",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAxwHkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-19T15:22:37.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "u23524652_HW03",
+              "DocumentMoniker": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\u23524652_HW03.csproj",
+              "RelativeDocumentMoniker": "u23524652_HW03\\u23524652_HW03.csproj",
+              "ToolTip": "C:\\Users\\chris\\OneDrive\\Desktop\\University of Pretoria\\Year 2\\YEAR\\INF 272\\u23524652_HW03\\u23524652_HW03\\u23524652_HW03.csproj",
+              "RelativeToolTip": "u23524652_HW03\\u23524652_HW03.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-10-19T15:18:59.475Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
